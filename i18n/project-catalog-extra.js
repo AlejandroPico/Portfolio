@@ -232,6 +232,19 @@ const extraCatalogProjects=[
       "Religiones",
       "Investigación"
     ]
+  },
+  {
+    "id": "maps",
+    "key": "maps",
+    "title": "Maps",
+    "url": "https://alejandropico.github.io/Maps/",
+    "repo": "https://github.com/AlejandroPico/Maps",
+    "icon": "https://alejandropico.github.io/Maps/favicon.svg",
+    "description": "Atlas cartográfico mundial para explorar mapas históricos y actuales de distintas épocas y territorios, consultar sus fuentes y comparar cartografía georreferenciada sobre un mismo lugar.",
+    "tags": [
+      "Cartografía",
+      "Historia"
+    ]
   }
 ];
 const extraCatalogTranslations={
@@ -361,6 +374,13 @@ const extraCatalogTranslations={
         "Religiones",
         "Investigación"
       ]
+    },
+    "maps": {
+      "description": "Atlas cartográfico mundial para explorar mapas históricos y actuales de distintas épocas y territorios, consultar sus fuentes y comparar cartografía georreferenciada sobre un mismo lugar.",
+      "tags": [
+        "Cartografía",
+        "Historia"
+      ]
     }
   },
   "ca": {
@@ -488,6 +508,13 @@ const extraCatalogTranslations={
       "tags": [
         "Religions",
         "Recerca"
+      ]
+    },
+    "maps": {
+      "description": "Atles cartogràfic mundial per explorar mapes històrics i actuals de diferents èpoques i territoris, consultar-ne les fonts i comparar cartografia georeferenciada sobre un mateix lloc.",
+      "tags": [
+        "Cartografia",
+        "Història"
       ]
     }
   },
@@ -617,6 +644,13 @@ const extraCatalogTranslations={
         "Religions",
         "Research"
       ]
+    },
+    "maps": {
+      "description": "World atlas for exploring historical and modern maps across periods and territories, consulting their sources and comparing georeferenced maps of the same location.",
+      "tags": [
+        "Cartography",
+        "History"
+      ]
     }
   },
   "fr": {
@@ -744,6 +778,13 @@ const extraCatalogTranslations={
       "tags": [
         "Religions",
         "Recherche"
+      ]
+    },
+    "maps": {
+      "description": "Atlas cartographique mondial pour explorer des cartes anciennes et actuelles de différentes époques et régions, consulter leurs sources et comparer des cartes géoréférencées d’un même lieu.",
+      "tags": [
+        "Cartographie",
+        "Histoire"
       ]
     }
   },
@@ -873,6 +914,13 @@ const extraCatalogTranslations={
         "Religionen",
         "Forschung"
       ]
+    },
+    "maps": {
+      "description": "Weltatlas zur Erkundung historischer und aktueller Karten verschiedener Epochen und Regionen, zur Einsicht in ihre Quellen und zum Vergleich georeferenzierter Karten desselben Ortes.",
+      "tags": [
+        "Kartografie",
+        "Geschichte"
+      ]
     }
   },
   "pt": {
@@ -1001,6 +1049,13 @@ const extraCatalogTranslations={
         "Religiões",
         "Investigação"
       ]
+    },
+    "maps": {
+      "description": "Atlas cartográfico mundial para explorar mapas históricos e atuais de diferentes épocas e territórios, consultar as suas fontes e comparar cartografia georreferenciada do mesmo local.",
+      "tags": [
+        "Cartografia",
+        "História"
+      ]
     }
   },
   "it": {
@@ -1128,6 +1183,13 @@ const extraCatalogTranslations={
       "tags": [
         "Religioni",
         "Ricerca"
+      ]
+    },
+    "maps": {
+      "description": "Atlante cartografico mondiale per esplorare mappe storiche e attuali di diverse epoche e territori, consultarne le fonti e confrontare carte georeferenziate dello stesso luogo.",
+      "tags": [
+        "Cartografia",
+        "Storia"
       ]
     }
   }
